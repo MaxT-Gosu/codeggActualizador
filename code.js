@@ -1935,6 +1935,18 @@ const baseDeDatos = [
         fecha: "2026-09-15",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "CAWB-073", 
+        titulo: "The Fate Of A Schoolgirl In Uniform Who Gets Pregnant", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/CAWB-073/cawb00073jp-18.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/CAWB-073/cawb00073jp-10.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/CAWB-073/Cawb-073.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/CAWB-073/Untitled%20project6.mp4", 
+        estudio: "Kawaii",
+        actriz: "Satsuki Nao",
+        fecha: "2026-12-01",
+        tags: "Reducing Mosaic"
+    },
 
 
 
