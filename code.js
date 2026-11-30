@@ -1947,6 +1947,18 @@ const baseDeDatos = [
         fecha: "2026-12-01",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "MADV-646", 
+        titulo: "An Unexpected Secret That Gives Me A Full Erection", 
+        poster: "https://appcine.b-cdn.net/Codegg/MADV-646/1.jpg", 
+        bg: "https://appcine.b-cdn.net/Codegg/MADV-646/madv00646jp-3.jpg", 
+        video: "https://appcine.b-cdn.net/Codegg/MADV-646/Madv-646.mp4",
+        preview: "https://appcine.b-cdn.net/Codegg/MADV-646/Untitled%20project.mp4", 
+        estudio: "Maniac",
+        actriz: "Iioka Kanako",
+        fecha: "2026-11-10",
+        tags: "Reducing Mosaic"
+    }
 
 
 
