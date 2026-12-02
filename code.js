@@ -1983,6 +1983,18 @@ const baseDeDatos = [
         fecha: "2026-12-01",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "MKMP-770", 
+        titulo: "Oni Ikase Oto Alice", 
+        poster: "https://appcine.b-cdn.net/Codegg/MKMP-770/4c0171d2df.webp", 
+        bg: "https://appcine.b-cdn.net/Codegg/MKMP-770/mkmp00770jp-14.jpg", 
+        video: "https://appcine.b-cdn.net/Codegg/MKMP-770/Mkmp-770.mp4",
+        preview: "https://appcine.b-cdn.net/Codegg/MKMP-770/Untitled%20project3.mp4", 
+        estudio: "IROKE",
+        actriz: "Seina Arisa",
+        fecha: "2026-11-10",
+        tags: "Reducing Mosaic"
+    },
 
 
 
