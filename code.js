@@ -1995,6 +1995,18 @@ const baseDeDatos = [
         fecha: "2026-11-10",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "BMW-372", 
+        titulo: "Being Looked Down Upon And Subjected To Cock", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/BMW-372/bmw00372jp-9.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/BMW-372/bmw00372jp-15.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/BMW-372/Bmw-372.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/BMW-372/BMW-372preview.mp4", 
+        estudio: "Wanz Factory",
+        actriz: "Varios Model",
+        fecha: "2026-12-01",
+        tags: "Reducing Mosaic"
+    },
 
 
 
