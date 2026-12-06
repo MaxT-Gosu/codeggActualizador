@@ -2007,6 +2007,18 @@ const baseDeDatos = [
         fecha: "2026-12-01",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "DSOD-141", 
+        titulo: "Her Mother Is More My Sexual Preference Than Her", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/DSOD-141/dsod00141jp-8.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/DSOD-141/dsod00141jp-3.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/DSOD-141/Dsod-141.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/DSOD-141/G.mp4", 
+        estudio: "Das!",
+        actriz: "Iioka Kanako",
+        fecha: "2026-11-24",
+        tags: "Reducing Mosaic"
+    },
 
 
 
