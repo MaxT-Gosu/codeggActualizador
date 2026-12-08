@@ -2019,6 +2019,18 @@ const baseDeDatos = [
         fecha: "2026-11-24",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "DOKS-698", 
+        titulo: "Sensitive Nurses Reach Orgasms From Nipple Stimulation", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/DOKS-698/images.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/DOKS-698/36doks00698jp-20.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/DOKS-698/Doks-698.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/DOKS-698/DOKS-698preview.mp4", 
+        estudio: "Office Ks",
+        actriz: "Yasaka Nagi",
+        fecha: "Yasaka Nagi",
+        tags: "Reducing Mosaic"
+    },
 
 
 
