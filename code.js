@@ -2028,7 +2028,19 @@ const baseDeDatos = [
         preview: "https://CINEMAX.b-cdn.net/codeGG/DOKS-698/DOKS-698preview.mp4", 
         estudio: "Office Ks",
         actriz: "Yasaka Nagi",
-        fecha: "Yasaka Nagi",
+        fecha: "2026-12-08",
+        tags: "Reducing Mosaic"
+    },
+    { 
+        id: "CEMD-925", 
+        titulo: "Office Lady Obsessed With Bondage And 'Female", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/CEMD-925/1.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/CEMD-925/cemd00925jp-17.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/CEMD-925/Cemd-925.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/CEMD-925/CEMD-925preview.mp4", 
+        estudio: "Serebu No Tomo",
+        actriz: "Itoi Ruka",
+        fecha: "2026-12-08",
         tags: "Reducing Mosaic"
     },
 
