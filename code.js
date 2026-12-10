@@ -2043,6 +2043,18 @@ const baseDeDatos = [
         fecha: "2026-12-08",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "EMBM-057", 
+        titulo: "Completely Suffocates Face During Face-sitting.", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/EMBM-057/1.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/EMBM-057/h_1650embm057jp-20.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/EMBM-057/Embm-057.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/EMBM-057/EMBM-057preview.mp4", 
+        estudio: "Emblem",
+        actriz: "Akane Sana",
+        fecha: "2026-11-20",
+        tags: "Reducing Mosaic"
+    },
 
 
 
