@@ -2055,7 +2055,18 @@ const baseDeDatos = [
         fecha: "2026-11-20",
         tags: "Reducing Mosaic"
     },
-
+    { 
+        id: "JQJ-009", 
+        titulo: "Abandoned My Daily Life And All My Responsibilities For A Week", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/JQJ-009/1.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/JQJ-009/jqj00009jp-9.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/JQJ-009/Jqj-009.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/JQJ-009/JQJ-009preview.mp4", 
+        estudio: "Madonna",
+        actriz: "Jinguuji Nao",
+        fecha: "2026-12-08",
+        tags: "Reducing Mosaic"
+    },
 
 
 ];
