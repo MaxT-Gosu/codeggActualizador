@@ -2067,6 +2067,18 @@ const baseDeDatos = [
         fecha: "2026-12-08",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "VAGU-296", 
+        titulo: "The Allure Of Beautiful Legs In Pantyhose", 
+        poster: "https://appcine.b-cdn.net/Codegg/VAGU-296/vagu296jp-1.jpg", 
+        bg: "https://appcine.b-cdn.net/Codegg/VAGU-296/vagu296jp-8.jpg", 
+        video: "https://appcine.b-cdn.net/Codegg/VAGU-296/Vagu-296.mp4",
+        preview: "https://appcine.b-cdn.net/Codegg/VAGU-296/Untitled%20projectasd.mp4", 
+        estudio: "Ultima",
+        actriz: "Asahi Rio",
+        fecha: "2026-11-17",
+        tags: "Reducing Mosaic"
+    },
 
 
 ];
