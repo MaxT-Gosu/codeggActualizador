@@ -2079,6 +2079,18 @@ const baseDeDatos = [
         fecha: "2026-11-17",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "JERA-038", 
+        titulo: "My Obedient Cum-drinking Doll, Shy Sex Friend Aise Mina", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/JERA-038/1.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/JERA-038/1jera038jp-7.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/JERA-038/Jera-038.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/JERA-038/Untitled%20project.mp4", 
+        estudio: "Yuuyake Jealousy",
+        actriz: "Aise Mina",
+        fecha: "2026-08-20",
+        tags: "Reducing Mosaic"
+    },
 
 
 ];
