@@ -2091,6 +2091,18 @@ const baseDeDatos = [
         fecha: "2026-08-20",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "SGKI-122", 
+        titulo: "Beautiful Newlywed Announcer With A Red Complexion", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/SGKI-122/1sgki122jp-1.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/SGKI-122/1sgki122jp-5.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/SGKI-122/Sgki-122.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/SGKI-122/Untitled%20project456.mp4", 
+        estudio: "Shokugyou Joshi ",
+        actriz: "EMPTY",
+        fecha: "2027-01-07",
+        tags: "Reducing Mosaic"
+    },
 
 
 ];
