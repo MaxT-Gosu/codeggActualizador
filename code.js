@@ -2103,6 +2103,18 @@ const baseDeDatos = [
         fecha: "2027-01-07",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "JURA-226", 
+        titulo: "First-Time Filming Of A Married Woman", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/JURA-226/h_086jura226jp-9.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/JURA-226/h_086jura226jp-10.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/JURA-226/Jura-226.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/JURA-226/JURA-226preview.mp4", 
+        estudio: "Center Village",
+        actriz: "Mashiro Yurine",
+        fecha: "2026-12-03",
+        tags: "Reducing Mosaic"
+    },
 
 
 ];
