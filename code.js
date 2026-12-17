@@ -2115,6 +2115,18 @@ const baseDeDatos = [
         fecha: "2026-12-03",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "MIAB-678", 
+        titulo: " I Was Filling In As A Memorial Nude Model", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/MIAB-678/miab00678jp-10.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/MIAB-678/miab00678jp-15.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/MIAB-678/Miab-678.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/MIAB-678/MIAB-678preview.mp4", 
+        estudio: "MOODYZ",
+        actriz: "Oshikawa Yuuri",
+        fecha: "2026-09-01",
+        tags: "Reducing Mosaic"
+    },
 
 
 ];
