@@ -2127,6 +2127,18 @@ const baseDeDatos = [
         fecha: "2026-09-01",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "HSM-092", 
+        titulo: "Newly-minded, Petite Transsexual Hime Dot Love", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/HSM-092/h_458hsm092jp-6.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/HSM-092/h_458hsm092jp-17.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/HSM-092/Hsm-092.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/HSM-092/HSM-092preview.mp4", 
+        estudio: "Hime.STYLE",
+        actriz: "Saeki Yukino",
+        fecha: "2026-11-10",
+        tags: "trans"
+    },
 
 
 ];
