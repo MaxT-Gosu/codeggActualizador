@@ -2139,6 +2139,18 @@ const baseDeDatos = [
         fecha: "2026-11-10",
         tags: "trans"
     },
+    { 
+        id: "MIDA-867", 
+        titulo: "Cumming Inside Is Now Allowed.", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/MIDA-867/mida00867jp-2.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/MIDA-867/mida00867jp-5.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/MIDA-867/Mida-867.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/MIDA-867/Untitled%20project55.mp4", 
+        estudio: "Moodyz Diva",
+        actriz: "Kanade Tamaki",
+        fecha: "MIDA-867",
+        tags: "Reducing Mosaic"
+    },
 
 
 ];
