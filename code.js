@@ -2151,6 +2151,19 @@ const baseDeDatos = [
         fecha: "MIDA-867",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "MIMK-268", 
+        titulo: "My Friend's Stepmother Live Action Version", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/MIMK-268/mimk00268jp-10.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/MIMK-268/mimk00268jp-5.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/MIMK-268/Mimk-268.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/MIMK-268/Untitled%20project.mp4", 
+        estudio: "Mankitsu",
+        actriz: "Julia",
+        fecha: "2026-03-03",
+        tags: "Reducing Mosaic"
+    },
+
 
 
 ];
