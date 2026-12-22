@@ -2163,6 +2163,18 @@ const baseDeDatos = [
         fecha: "2026-03-03",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "ASEX-012", 
+        titulo: "Genuine Anal Company Co., Ltd. A Plump", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/ASEX-012/1asex012jp-1.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/ASEX-012/1asex012jp-15.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/ASEX-012/Asex-012.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/ASEX-012/Untitled%20projectQQQ.mp4", 
+        estudio: "ASSMI",
+        actriz: "Tamaki Kurumi",
+        fecha: "2026-04-23",
+        tags: "Reducing Mosaic"
+    },
 
 
 
