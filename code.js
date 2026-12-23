@@ -2175,6 +2175,18 @@ const baseDeDatos = [
         fecha: "2026-04-23",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "DSOD-086", 
+        titulo: "Exposing The Perverse Sexual Fetishes Of The Transsexual", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/DSOD-086/dsod00086jp-1.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/DSOD-086/dsod00086jp-3.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/DSOD-086/Dsod-086.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/DSOD-086/Untitled%20project.mp4", 
+        estudio: "Das!",
+        actriz: "Hiiragi Kana",
+        fecha: "2026-04-23",
+        tags: "trans"
+    },
 
 
 
