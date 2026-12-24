@@ -2187,6 +2187,18 @@ const baseDeDatos = [
         fecha: "2026-04-23",
         tags: "trans"
     },
+    { 
+        id: "DSOD-163", 
+        titulo: "That Day, My Son Became A 'daughter", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/DSOD-163/dsod00163jp-9.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/DSOD-163/dsod00163jp-7.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/DSOD-163/Dsod-163.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/DSOD-163/Untitled%20project555.mp4", 
+        estudio: "Das!",
+        actriz: "Tsukino Hina",
+        fecha: "2026-12-22",
+        tags: "trans"
+    },
 
 
 
