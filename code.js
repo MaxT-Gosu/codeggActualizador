@@ -2223,6 +2223,18 @@ const baseDeDatos = [
         fecha: "2026-11-24",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "MIDA-385", 
+        titulo: "No Script! After A Month Of Abstinence, Mitsuki Momota", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/MIDA-385/mida00385jp-2.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/MIDA-385/mida00385jp-11.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/MIDA-385/Mida-385.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/MIDA-385/MIDA-385._random60_5s_1x1.mp4", 
+        estudio: "Moodyz Diva",
+        actriz: "Momota Mitsuki",
+        fecha: "2025-11-04",
+        tags: "Reducing Mosaic"
+    },
 
 
 
