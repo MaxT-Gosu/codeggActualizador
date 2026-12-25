@@ -2197,7 +2197,7 @@ const baseDeDatos = [
         estudio: "Das!",
         actriz: "Tsukino Hina",
         fecha: "2026-12-22",
-        tags: "trans"
+        tags: "Reducing Mosaic"
     },
     { 
         id: "ATID-383", 
@@ -2209,7 +2209,19 @@ const baseDeDatos = [
         estudio: "In Mad",
         actriz: "Kawana Ai",
         fecha: "2019-12-07",
-        tags: "trans"
+        tags: "Reducing Mosaic"
+    },
+    { 
+        id: "JUR-910", 
+        titulo: "Come Back When You Want To Cum Again", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/JUR-910/jur00910jp-8.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/JUR-910/jur00910jp-5.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/JUR-910/Jur-910.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/JUR-910/JUR-910._random60_5s_1x1.mp4", 
+        estudio: "Madonna",
+        actriz: "Nanami Tina",
+        fecha: "2026-11-24",
+        tags: "Reducing Mosaic"
     },
 
 
