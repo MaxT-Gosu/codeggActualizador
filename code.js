@@ -2199,6 +2199,18 @@ const baseDeDatos = [
         fecha: "2026-12-22",
         tags: "trans"
     },
+    { 
+        id: "ATID-383", 
+        titulo: "I'm Fine Because I'm A Dad", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/ATID-383/1.webp", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/ATID-383/atid00383jp-12.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/ATID-383/Atid-383.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/ATID-383/ATID-383preview.mp4", 
+        estudio: "In Mad",
+        actriz: "Kawana Ai",
+        fecha: "2019-12-07",
+        tags: "trans"
+    },
 
 
 
