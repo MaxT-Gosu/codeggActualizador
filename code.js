@@ -2235,6 +2235,18 @@ const baseDeDatos = [
         fecha: "2025-11-04",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "CJOD-542", 
+        titulo: "Plain-looking Glasses-wearing Big-breasted Soap Girl", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/CJOD-542/cjod00542jp-11.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/CJOD-542/cjod00542jp-16.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/CJOD-542/Cjod-542.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/CJOD-542/CJOD-542._random60_5s_1x1.mp4", 
+        estudio: "Chijo Hebun",
+        actriz: "Arioka Miu",
+        fecha: "2026-12-29",
+        tags: "Reducing Mosaic"
+    },
 
 
 
