@@ -2247,6 +2247,18 @@ const baseDeDatos = [
         fecha: "2026-12-29",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "MISM-475", 
+        titulo: "A Girl Who Eats A Lot Of Vomit.", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/MISM-475/mism00475jp-6.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/MISM-475/mism00475jp-10.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/MISM-475/Mism-475.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/MISM-475/MISM-475._random60_5s_1x1.mp4", 
+        estudio: "Emumusume Lab",
+        actriz: "Kasagi Ichika",
+        fecha: "2026-11-24",
+        tags: "Reducing Mosaic"
+    },
 
 
 
