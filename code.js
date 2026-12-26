@@ -2259,6 +2259,18 @@ const baseDeDatos = [
         fecha: "2026-11-24",
         tags: "Reducing Mosaic"
     },
+    { 
+        id: "MVSD-719", 
+        titulo: "Neighborhood Association Sacrifice Sex Slave", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/MVSD-719/mvsd00719jp-13.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/MVSD-719/mvsd00719jp-9.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/MVSD-719/Mvsd-719.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/MVSD-719/MVSD-719._random60_5s_1x1.mp4", 
+        estudio: "MS Video Group",
+        actriz: "Kozuki Noa",
+        fecha: "2026-12-15",
+        tags: "Reducing Mosaic"
+    },
 
 
 
