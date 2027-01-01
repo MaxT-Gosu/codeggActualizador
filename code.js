@@ -1842,10 +1842,10 @@ const baseDeDatos = [
     { 
         id: "AARM-374", 
         titulo: "Practical For Masturbation! Erotic Video", 
-        poster: "https://appcine.b-cdn.net/Codegg/AARM-374/ac380d4fd8.webp", 
-        bg: "https://appcine.b-cdn.net/Codegg/AARM-374/vlcsnap-2026-11-20-06h10m25s111.png", 
-        video: "https://appcine.b-cdn.net/Codegg/AARM-374/Aarm-374.mp4",
-        preview: "https://appcine.b-cdn.net/Codegg/AARM-374/AARM-374preview.mp4", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/AARM-374/ac380d4fd8.webp", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/AARM-374/vlcsnap-2026-11-20-06h10m25s111.png", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/AARM-374/Aarm-374.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/AARM-374/Aarm-374._random60_5s_1x1.mp4", 
         estudio: "Aroma Kikaku",
         actriz: "Yorimoto Shiori",
         fecha: "2026-11-10",
@@ -2270,6 +2270,42 @@ const baseDeDatos = [
         actriz: "Kozuki Noa",
         fecha: "2026-12-15",
         tags: "Reducing Mosaic"
+    },
+    { 
+        id: "HALT-088", 
+        titulo: "A Corporate Slave Office Lady, Whose Sanity Has Collapsed Due", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/HALT-088/1.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/HALT-088/vlcsnap-2026-12-29-14h42m13s439.png", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/MVSD-719/Mvsd-719.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/HALT-088/Halt-088.mp4", 
+        estudio: "Sabasushi",
+        actriz: "Minato Namiryu",
+        fecha: "2026-07-21",
+        tags: "Reducing Mosaic"
+    },
+    { 
+        id: "PBD-530", 
+        titulo: "Office Lady Pantyhose Ripped Apart, Rape And 50 Ejaculations", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/PBD-530/pbd00530jp-2.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/PBD-530/pbd00530jp-7.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/PBD-530/Pbd-530.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/PBD-530/PBD-530._random60_5s_1x1.mp4", 
+        estudio: "Premium Best",
+        actriz: "Varius model",
+        fecha: "2026-11-17",
+        tags: "Reducing Mosaic"
+    },
+    { 
+        id: "DSOD-070", 
+        titulo: "Because I'm A Trans Woman, I Know All The Spots That Feel Good For Men", 
+        poster: "https://CINEMAX.b-cdn.net/codeGG/DSOD-070/dsod00070jp-6.jpg", 
+        bg: "https://CINEMAX.b-cdn.net/codeGG/DSOD-070/dsod00070jp-8.jpg", 
+        video: "https://CINEMAX.b-cdn.net/codeGG/DSOD-070/Dsod-070.mp4",
+        preview: "https://CINEMAX.b-cdn.net/codeGG/DSOD-070/DSOD-070._random60_5s_1x1.mp4", 
+        estudio: "Das!",
+        actriz: "Ikeda Marina",
+        fecha: "2026-08-11",
+        tags: "trans"
     },
 
 
